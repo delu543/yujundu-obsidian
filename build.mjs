@@ -11,7 +11,7 @@ await build({
   format: "cjs",
   platform: "browser",
   target: "es2022",
-  external: ["obsidian"],
+  external: ["obsidian", "node:fs/promises", "node:path"],
   outfile: resolve(output, "main.js"),
   legalComments: "inline",
 });

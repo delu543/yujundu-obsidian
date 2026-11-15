@@ -1,5 +1,5 @@
 import { requestUrl } from "obsidian";
-import type { Change, ChangePage, Paired, Pairing, SyncFile } from "./protocol";
+import type { Change, ChangePage, Paired, Pairing, SyncFile, VaultIndex } from "./protocol";
 import type { SyncApi } from "./vault-sync";
 
 export const defaultOrigin = "https://read.dream-maker.xyz";
@@ -19,15 +19,16 @@ export class SyncProblem extends Error {
 
 export class LibraryClient implements SyncApi {
   constructor(readonly origin: string, private readonly bearer?: string) {}
-  private async api<T>(route: string, payload?: object) {
+  private async api<T>(route: string, payload?: object, method = payload ? "POST" : "GET") {
     const response = await requestUrl({
-      url: new URL("/api/kb/v1/" + route, this.origin).href, method: payload ? "POST" : "GET", throw: false,
+      url: new URL("/api/kb/v1/" + route, this.origin).href, method, throw: false,
       headers: { Accept: "application/json", ...(this.bearer ? { Authorization: "Bearer " + this.bearer } : {}) },
       ...(payload ? { contentType: "application/json", body: JSON.stringify(payload) } : {}),
     });
     if (response.status < 200 || response.status >= 300) {
       const wait = Number(Object.entries(response.headers).find(([name]) => name.toLowerCase() === "retry-after")?.[1]);
       const message = response.status === 401 ? "网站授权已失效，请重新配对。"
+        : response.status === 403 && route === "vault/notes" ? "网站的笔记索引授权已关闭。"
         : response.status === 429 ? "站点暂时限制了同步频率，已保留同步位置。"
         : response.status === 410 ? "配对码已过期，请重新开始。"
         : response.status === 404 ? "这个站点暂未提供所请求的同步内容。"
@@ -36,7 +37,7 @@ export class LibraryClient implements SyncApi {
     }
     return response.json as T;
   }
-  start(label: string, proofHash: string) { return this.api<Pairing>("device", { action: "start", label, proofHash }); }
+  start(label: string, proofHash: string, vaultWrite = false) { return this.api<Pairing>("device", { action: "start", label, proofHash, ...(vaultWrite ? { vaultWrite } : {}) }); }
   poll(deviceCode: string, bearer: string) { return this.api<Paired>("device", { action: "poll", deviceCode, bearer }); }
   page(cursor: string | null) {
     const query = new URLSearchParams({ limit: "24" });
@@ -53,6 +54,9 @@ export class LibraryClient implements SyncApi {
       throw error;
     }
   }
+  vaultStatus() { return this.api<{ revision: number }>("vault/notes"); }
+  uploadVault(index: VaultIndex, revision: number) { return this.api<{ indexed: number; revision: number }>("vault/notes", { ...index, revision }); }
+  clearVault() { return this.api<{ cleared: boolean }>("vault/notes", undefined, "DELETE"); }
 }
 
 export async function deviceSecret() {
