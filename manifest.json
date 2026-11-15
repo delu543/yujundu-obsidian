@@ -1,0 +1,10 @@
+{
+  "id": "yujundu-sync",
+  "name": "与君读",
+  "version": "0.1.0",
+  "minAppVersion": "1.12.7",
+  "description": "Sync reading archives, notes, and concepts from your 与君读 account into an Obsidian vault.",
+  "author": "delu543",
+  "authorUrl": "https://github.com/delu543",
+  "isDesktopOnly": true
+}

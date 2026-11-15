@@ -1,0 +1,9 @@
+export const fileKinds = ["book", "archive", "excerpt", "concept", "link"] as const;
+export type FileKind = typeof fileKinds[number];
+export const resourceKinds = ["books", "archives", "concepts", "links"] as const;
+export type ResourceKind = typeof resourceKinds[number];
+export type SyncFile = { id: string; path: string; type: FileKind; markdown: string };
+export type Change = { seq: number; kind: ResourceKind; id: string; action: "upsert" | "remove" };
+export type ChangePage = { cursor: string; hasMore: boolean; changes: Change[] };
+export type Pairing = { deviceCode: string; userCode: string; verificationUri: string; expiresIn: number; interval: number };
+export type Paired = { state: "authorized"; id: string; scopes: string[]; accountKey: string } | { state: "pending"; interval: number };
