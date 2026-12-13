@@ -1,6 +1,10 @@
-# 与君读 · Obsidian 同步
+<a id="与君读--obsidian-同步"></a>
 
-把与君读里的读书档案、划线和想法、概念卡与跨书连接同步到你的 Obsidian 库。插件使用与君读的知识库 v1 接口，支持 Obsidian 桌面版 1.12.7 及以上。
+# <picture><img src="docs/art/cover.svg" width="100%" alt="与君读 · Obsidian 同步"></picture>
+
+把与君读的划线、想法、概念卡和跨书关联同步到 Obsidian 资料库。
+
+**桌面版 1.12.7 及以上**　·　与君读知识库 v1 接口
 
 [安装](#安装)　·　[连接与同步](#连接与同步)　·　[文件和凭证](#文件和凭证)　·　[更新记录](CHANGELOG.md)
 

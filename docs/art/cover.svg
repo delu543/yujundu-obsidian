@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 272" width="1200" height="272" role="img">
+<title>与君读 · Obsidian</title>
+<rect width="1200" height="272" fill="#eae1e0"/>
+<g transform="translate(78 68)" opacity="1">
+<g transform="rotate(0)" opacity="1">
+<path d="M0 0 Q-3 -17 14 -14 Q17 3 0 0" fill="#a34235"/>
+</g>
+<g transform="rotate(90)" opacity="1">
+<path d="M0 0 Q-3 -17 14 -14 Q17 3 0 0" fill="#a34235"/>
+</g>
+<g transform="rotate(180)" opacity="1">
+<path d="M0 0 Q-3 -17 14 -14 Q17 3 0 0" fill="#a34235"/>
+</g>
+<g transform="rotate(270)" opacity="1">
+<path d="M0 0 Q-3 -17 14 -14 Q17 3 0 0" fill="#a34235"/>
+</g>
+<ellipse cx="0" cy="0" rx="3" ry="3" fill="#eae1e0" stroke="none" stroke-width="0" opacity="1"/>
+</g>
+<text x="110" y="75" font-size="20" font-family="Helvetica Neue, Arial, sans-serif" fill="#4c2c3b" font-weight="500" letter-spacing="3.7">JASPER   /   READING  NOTES</text>
+<text x="60" y="187" font-size="74" font-family="Songti SC, STSong, Noto Serif CJK SC, SimSun, serif" fill="#4c2c3b" font-weight="700" letter-spacing="2">与君读 · Obsidian</text>
+<path d="M66 226H176" fill="none" stroke="#a34235" stroke-width="3"/>
+<path d="M176 226H570" fill="none" stroke="#ad8253" stroke-width="1" opacity="0.66"/>
+<g transform="translate(966 136)" opacity="1">
+<g transform="rotate(0)" opacity="1">
+<ellipse cx="0" cy="0" rx="130" ry="53" fill="none" stroke="#ad8253" stroke-width="1.4" opacity="1"/>
+</g>
+<g transform="rotate(36)" opacity="1">
+<ellipse cx="0" cy="0" rx="130" ry="53" fill="none" stroke="#ad8253" stroke-width="1.4" opacity="1"/>
+</g>
+<g transform="rotate(72)" opacity="1">
+<ellipse cx="0" cy="0" rx="130" ry="53" fill="none" stroke="#ad8253" stroke-width="1.4" opacity="1"/>
+</g>
+<g transform="rotate(108)" opacity="1">
+<ellipse cx="0" cy="0" rx="130" ry="53" fill="none" stroke="#ad8253" stroke-width="1.4" opacity="1"/>
+</g>
+<g transform="rotate(144)" opacity="1">
+<ellipse cx="0" cy="0" rx="130" ry="53" fill="none" stroke="#ad8253" stroke-width="1.4" opacity="1"/>
+</g>
+<path d="M-151 52L-74 -78L64 -52L147 56L21 96L-151 52L0 0L147 56M-74 -78L21 96L64 -52" fill="none" stroke="#4c2c3b" stroke-width="2"/>
+<ellipse cx="-151" cy="52" rx="14" ry="14" fill="#eae1e0" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="-151" cy="52" rx="14" ry="14" fill="none" stroke="#4c2c3b" stroke-width="2" opacity="1"/>
+<ellipse cx="-151" cy="52" rx="6" ry="6" fill="#8e5c6d" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="-74" cy="-78" rx="14" ry="14" fill="#eae1e0" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="-74" cy="-78" rx="14" ry="14" fill="none" stroke="#4c2c3b" stroke-width="2" opacity="1"/>
+<ellipse cx="-74" cy="-78" rx="6" ry="6" fill="#8e5c6d" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="64" cy="-52" rx="14" ry="14" fill="#eae1e0" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="64" cy="-52" rx="14" ry="14" fill="none" stroke="#4c2c3b" stroke-width="2" opacity="1"/>
+<ellipse cx="64" cy="-52" rx="6" ry="6" fill="#8e5c6d" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="147" cy="56" rx="14" ry="14" fill="#eae1e0" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="147" cy="56" rx="14" ry="14" fill="none" stroke="#4c2c3b" stroke-width="2" opacity="1"/>
+<ellipse cx="147" cy="56" rx="6" ry="6" fill="#8e5c6d" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="21" cy="96" rx="14" ry="14" fill="#eae1e0" stroke="none" stroke-width="0" opacity="1"/>
+<ellipse cx="21" cy="96" rx="14" ry="14" fill="none" stroke="#4c2c3b" stroke-width="2" opacity="1"/>
+<ellipse cx="21" cy="96" rx="6" ry="6" fill="#8e5c6d" stroke="none" stroke-width="0" opacity="1"/>
+<path d="M-47 -9L-6 -65L42 -16L21 47L-27 54Z" fill="#a34235" stroke="#4c2c3b" stroke-width="2"/>
+<path d="M-6 -65L-18 -1L21 47M-18 -1L-27 54M-47 -9L-18 -1L42 -16" fill="none" stroke="#eae1e0" stroke-width="2"/>
+</g>
+</svg>
