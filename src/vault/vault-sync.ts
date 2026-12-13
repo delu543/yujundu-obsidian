@@ -1,5 +1,5 @@
-import type { Change, ChangePage, FileKind, SyncFile } from "./protocol";
-import { fileKinds, resourceKinds } from "./protocol";
+import type { Change, ChangePage, FileKind, SyncFile } from "../api/protocol";
+import { fileKinds, resourceKinds } from "../api/protocol";
 
 export type ManagedFile = { id: string; resource: string; path: string; type: FileKind; status: "active" | "moved" | "deleted" | "conflict" };
 export type Ledger = { cursor: string | null; files: Record<string, ManagedFile> };

@@ -1,6 +1,6 @@
 import { requestUrl } from "obsidian";
 import type { Change, ChangePage, Paired, Pairing, SyncFile, VaultIndex } from "./protocol";
-import type { SyncApi } from "./vault-sync";
+import type { SyncApi } from "../vault/vault-sync";
 
 export const defaultOrigin = "https://read.dream-maker.xyz";
 export function validOrigin(value: string) {

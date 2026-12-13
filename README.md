@@ -39,7 +39,7 @@
 
 ## 开发
 
-[插件入口](src/main.ts) · [同步逻辑](src/vault-sync.ts) · [协议](src/protocol.ts) · [版本清单](manifest.json)
+[插件入口](src/main.ts) · [同步逻辑](src/vault/vault-sync.ts) · [协议](src/api/protocol.ts) · [版本清单](manifest.json)
 
 使用 Node.js 24。在仓库根目录运行 `npm ci`、`npm run build`。构建在 `dist/` 生成 `main.js`、`manifest.json`、`styles.css`。将这三项打包为版本相同的 GitHub Release 资产供 BRAT 使用。
 

@@ -1,7 +1,7 @@
 import { realpath } from "node:fs/promises";
 import { resolve } from "node:path";
 import { FileSystemAdapter, getAllTags, TFolder, type App } from "obsidian";
-import type { VaultIndex } from "./protocol";
+import type { VaultIndex } from "../api/protocol";
 import { noteVector } from "./note-vector";
 import { cleanLine, folderFor, maxSourceBytes, noteLimit, safeFolder, summarizeVaultNote, vaultKey } from "./vault-note";
 

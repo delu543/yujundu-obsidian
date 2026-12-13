@@ -1,9 +1,9 @@
 import { App, FuzzySuggestModal, Modal, Notice, Plugin, PluginSettingTab, Setting, TFile, type TFolder, type Vault } from "obsidian";
-import { defaultOrigin, deviceSecret, LibraryClient, SyncProblem, validOrigin } from "./client";
-import { fileKinds, vaultWriteScope, type FileKind, type Pairing } from "./protocol";
-import { detachFile, emptyLedger, resumeDetached, safeVaultPath, syncVault, type Ledger, type VaultWriter } from "./vault-sync";
-import { indexFolders, scanIndex } from "./note-scanner";
-import { folderFor, folderLimit, safeFolder } from "./vault-note";
+import { defaultOrigin, deviceSecret, LibraryClient, SyncProblem, validOrigin } from "./api/client";
+import { fileKinds, vaultWriteScope, type FileKind, type Pairing } from "./api/protocol";
+import { detachFile, emptyLedger, resumeDetached, safeVaultPath, syncVault, type Ledger, type VaultWriter } from "./vault/vault-sync";
+import { indexFolders, scanIndex } from "./vault/note-scanner";
+import { folderFor, folderLimit, safeFolder } from "./vault/vault-note";
 
 type Preferences = { origin: string; folder: string; deviceLabel: string; onStart: boolean; enabled: boolean; types: FileKind[] };
 type Persisted = { prefs: Preferences; ledgers: Record<string, Ledger> };
