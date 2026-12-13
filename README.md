@@ -2,6 +2,8 @@
 
 把与君读里的读书档案、划线和想法、概念卡与跨书连接同步到你的 Obsidian 库。插件使用与君读的知识库 v1 接口，支持 Obsidian 桌面版 1.12.7 及以上。
 
+[安装](#安装)　·　[连接与同步](#连接与同步)　·　[文件和凭证](#文件和凭证)　·　[更新记录](CHANGELOG.md)
+
 ## 安装
 
 1. 安装并启用社区插件 [BRAT](https://github.com/TfTHacker/obsidian42-brat)。在 BRAT 设置中选择 **Add beta plugin**，填入 `delu543/yujundu-obsidian`，再选已发布的版本。
@@ -10,7 +12,11 @@
 
 ## 连接与同步
 
-在插件里生成设备短码。在与你账号对应的站点登录，打开「我的 → 连接 Obsidian」，输入短码并核对设备名称及读取范围，点击「授权这个设备」。首次连接会下载所选资料。之后可在插件设置或命令面板运行「立即同步阅读记录」。
+1. 在插件里生成设备短码。
+2. 登录对应站点，打开「我的 → 连接 Obsidian」，输入短码。
+3. 核对设备名称和读取范围，点击「授权这个设备」。首次连接会下载所选资料。
+
+以后可以在插件设置或命令面板运行「立即同步阅读记录」。
 
 默认站点是 `https://read.dream-maker.xyz`，连接需要站点启用知识库 v1。插件首发时该接口已在本地网站和隔离的 Obsidian 桌面库验证，正式站点的启用随网站版本发布。自托管填写站点的 HTTPS 根地址，本机测试可填写 HTTP 环回地址。
 
@@ -29,6 +35,12 @@
 
 ## 开发
 
+[插件入口](src/main.ts) · [同步逻辑](src/vault-sync.ts) · [协议](src/protocol.ts) · [版本清单](manifest.json)
+
 使用 Node.js 24。在仓库根目录运行 `npm ci`、`npm run build`。构建在 `dist/` 生成 `main.js`、`manifest.json`、`styles.css`。将这三项打包为版本相同的 GitHub Release 资产供 BRAT 使用。
 
 本仓库使用 [MIT 许可证](LICENSE)。
+
+---
+
+[Jasper Project · 全部公开项目](https://github.com/delu543/jasper-projects#readme)
